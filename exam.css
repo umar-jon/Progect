@@ -1,0 +1,257 @@
+.all {
+  padding: 30px 50px;
+  background-image: url(/background.png);
+}
+
+.all p {
+  color: white;
+}
+
+.all .div {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 20% 30% 50%;
+      grid-template-columns: 20% 30% 50%;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  padding: 0vh 10vh;
+}
+
+.all .div div {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[4];
+      grid-template-columns: repeat(4, 1fr);
+}
+
+.all .div button {
+  color: white;
+  background-color: blue;
+  padding: 15px 15px;
+  border-radius: 0vh;
+  border: none;
+  width: 30%;
+  margin: auto;
+}
+
+.all .div1 {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[2];
+      grid-template-columns: repeat(2, 1fr);
+  -webkit-box-pack: space-evenly;
+      -ms-flex-pack: space-evenly;
+          justify-content: space-evenly;
+  padding: 0vh 5vh;
+}
+
+.all .div1 .div4 {
+  padding: 7vh 0vh;
+}
+
+.all .div1 .p1 {
+  font-size: 5vh;
+}
+
+.all .div1 .but1 {
+  color: white;
+  background-color: blue;
+  padding: 15px 15px;
+  border-radius: 3vh;
+  border: none;
+  font-size: 2vh;
+}
+
+.all .div1 .but2 {
+  color: black;
+  background-color: white;
+  padding: 15px 15px;
+  border-radius: 3vh;
+  border: none;
+}
+
+.all .div3 {
+  padding: 2vh 4vh;
+  margin: 5vh 30vh;
+  background-color: white;
+}
+
+.all .div3 button {
+  color: white;
+  background-color: blue;
+  padding: 15px 4vh;
+  border-radius: 0vh;
+  border: none;
+  width: 100%;
+}
+
+.all .div3 input, .all .div3 select {
+  border: 1px solid gray;
+  padding: 1.2vh;
+  width: 90%;
+}
+
+.div5 {
+  width: 50%;
+  margin: auto;
+  text-align: center;
+}
+
+.div6, .divv1, .box3, .box4 {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[3];
+      grid-template-columns: repeat(3, 1fr);
+  gap: 15vh;
+  margin: 0vh 5vh;
+}
+
+.div6 p, .divv1 p, .box3 p, .box4 p {
+  font-size: 3vh;
+}
+
+.div6 a, .divv1 a, .box3 a, .box4 a {
+  font-size: 3vh;
+}
+
+.div6 .divv1, .divv1 .divv1, .box3 .divv1, .box4 .divv1 {
+  color: white;
+  font-size: 3vh;
+  padding: 2vh 2vh;
+  gap: 20px;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 20% 80%;
+      grid-template-columns: 20% 80%;
+  background-color: blue;
+}
+
+.div6 .div7, .divv1 .div7, .box3 .div7, .box4 .div7 {
+  display: -ms-grid;
+  display: grid;
+  border: 1px solid blue;
+}
+
+.div6 .div8, .divv1 .div8, .box3 .div8, .box4 .div8 {
+  padding: 1vh 2vh;
+}
+
+.divv1 div {
+  padding: 1vh;
+  border: 1px solid gray;
+}
+
+.box {
+  color: white;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[2];
+      grid-template-columns: repeat(2, 1fr);
+  gap: 20vh;
+  padding: 3vh 5vh;
+  background-color: #362424;
+}
+
+.box .w {
+  font-size: 5vh;
+}
+
+.box .w1 {
+  font-size: 3vh;
+}
+
+.box .box1 {
+  padding: 14vh;
+}
+
+.box button {
+  color: white;
+  background-color: blue;
+  padding: 15px 3vh;
+  border-radius: 0vh;
+  border: none;
+}
+
+.box input {
+  padding: 14px 3vh;
+}
+
+.box2 {
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: (1fr)[4];
+      grid-template-columns: repeat(4, 1fr);
+  gap: 10vh;
+  padding: 7vh 10vh;
+}
+
+.box2 div {
+  text-align: start;
+}
+
+.box3 {
+  gap: 5vh;
+}
+
+.box3 div {
+  padding: 1vh 2vh;
+}
+
+.box4 .box5 {
+  margin: auto;
+  text-align: center;
+  border: 1px solid blue;
+  padding: 2vh 3vh;
+}
+
+.box4 .w4 {
+  font-size: 4.2vh;
+}
+
+.box4 .box6 {
+  color: blue;
+  margin-left: 18vh;
+  display: -ms-grid;
+  display: grid;
+  -ms-grid-columns: 30px 10px;
+      grid-template-columns: 30px 10px;
+  -ms-grid-rows: (1fr)[2];
+      grid-template-rows: repeat(2, 1fr);
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  border: none;
+}
+
+.box4 .box7 {
+  -ms-grid-row: 1;
+  -ms-grid-row-span: 2;
+  -ms-grid-column: 1;
+  -ms-grid-column-span: 1;
+  grid-area: 1/1/3/2;
+  font-size: 4.2vh;
+}
+
+.box4 .box8 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 10px;
+}
+
+.box4 button {
+  font-size: 2vh;
+  color: white;
+  background-color: blue;
+  padding: 15px 10px;
+  border-radius: 0vh;
+  border: none;
+  width: 100%;
+}
+
+.caloda {
+  background-color: #272222;
+  color: white;
+}
+/*# sourceMappingURL=exam.css.map */
